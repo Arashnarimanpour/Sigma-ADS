@@ -42,7 +42,8 @@ ADS is highly significant for several reasons:
 It is a feature that allows for the hidden of files within the filesystem and the MFT, an attacker can leverage it to establish persistence.
 It enables attackers to Keep hidden sensitive data (such as information subject to HIPAA or GDPR regulations).
 It complicates both the detection process for SOC teams and EDR solutions and the Incident Response (IR) process.
-- Create Normal Directory 
+- Create Normal Directory
+
 ![796](Pasted%20image%2020261207225522.png)
 
 - Create ASD file 
