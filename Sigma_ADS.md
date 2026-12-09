@@ -129,12 +129,12 @@ SHA256=ABC123...
 IMPHASH=7A1B2C3D4E5F...
 ```
 
-``
+\
 	**Second Part : `filter_main_null`**
 	This section identifies items for which the Imphash is zero.
 A zero Imphash typically indicates that a valid Imphash could not be obtained for the content; for instance, the stream content of a PE file may not be parsable.
 
-``
+\
 	Third and Important Section: `Condition`
 	Pay close attention to this line:
 - selection: The string `IMPHASH=` must be present.
@@ -251,10 +251,15 @@ We run these commands on CMD :
 3. `echo This is hidden data > C:\Lab\test.exe:secret.exe`
 4. `echo Another hidden stream > C:\Lab\test.exe:payload.dat`
 5. `dir /r C:\Lab` 
+
 	 The You Can See Them :
-	 ![](Pasted%20image%2020261208233332.png) 
+	
+	 ![](Pasted%20image%2020261208233332.png)
+
 	And This In Your Splunk :
+	
 	![760](Pasted%20image%2020261208233525.png)
+
 
 
 
