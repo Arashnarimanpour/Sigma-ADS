@@ -11,13 +11,26 @@
 
 ### Contents
 
-| Fundamentals | Detection | Practical & Research |
-| :--- | :--- | :--- |
-| [01 · Original Sigma Rule](#first-going-to-observe-sigma-rule) | [04 · Rule analysis](#about-sigma-rule) | [05 · Laboratory](#about-laboratory) |
-| [02 · Alternate Data Streams](#about-ads) | [Detection logic](#check-the-logic-of-the-roll) | [06 · Conclusion](#at-the-end) |
-| [03 · IMPHASH](#about-imphash) | [False positives](#part-3) | [07 · References](#refrences-) |
+### Fundamentals
 
----
+[01 · Original Sigma Rule](#first-going-to-observe-sigma-rule)
+
+[02 · Alternate Data Streams](#about-ads)
+
+[03 · IMPHASH](#about-imphash)
+
+### Detection Logic
+
+[04 · Rule analysis](#about-sigma-rule)
+
+[05 · Laboratory](#about-laboratory)
+
+### Lab
+
+[Detection logic](#check-the-logic-of-the-roll)
+
+[False positives](#part-3)
+
 
 ## Overview
 
