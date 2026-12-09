@@ -257,7 +257,6 @@ We run these commands on CMD :
 	 ![](Pasted%20image%2020261208233332.png)
 
 	And This In Your Splunk :
-	
 	![760](Pasted%20image%2020261208233525.png)
 
 
