@@ -80,7 +80,7 @@ What is the main purpose of Rule?
 Based on **[MITRE ATT&CK: T1564.004](https://attack.mitre.org/techniques/T1564/004/)**
 
 Rule Title:
-	`Hidden Executable In NTFS Alternate Data Stream
+	Hidden Executable In NTFS Alternate Data Stream
 
 **The objective is to detect instances where an executable file is created or stored within an NTFS Alternate Data Stream (ADS).**
 
