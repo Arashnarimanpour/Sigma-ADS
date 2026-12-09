@@ -33,7 +33,6 @@
 
 
 
-
 ## Overview
 
 Here, we are going to examine one of SIGMA’s simple roles, which contains some very valuable insights.
