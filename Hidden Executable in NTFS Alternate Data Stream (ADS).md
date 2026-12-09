@@ -11,7 +11,7 @@
 
 ### Contents
 
-| Fundamentals | Detection | Research |
+| Fundamentals | Detection | Practical & Research |
 | :--- | :--- | :--- |
 | [01 · Original Sigma Rule](#first-going-to-observe-sigma-rule) | [04 · Rule analysis](#about-sigma-rule) | [05 · Laboratory](#about-laboratory) |
 | [02 · Alternate Data Streams](#about-ads) | [Detection logic](#check-the-logic-of-the-roll) | [06 · Conclusion](#at-the-end) |
@@ -59,7 +59,6 @@ regression_tests_path: regression_data/rules/windows/create_stream_hash/create_s
 ```
 
 
-<p align="right"><a href="#contents">Back to contents ↑</a></p>
 ***
 ## About ADS
 Let’s start with the concept of ADS, or "Alternate Data Stream." This feature allows Windows files to contain one or more additional data streams alongside their primary, standard content. Essentially, it is a feature of the NTFS file system that enables data to be hidden within another object, without altering the visible content or file size. By using commands such as `dir /r` and examining the `$DATA` attribute, one can identify exactly what data streams are associated with a given file.
@@ -87,7 +86,6 @@ It complicates both the detection process for SOC teams and EDR solutions and th
 
 
 
-<p align="right"><a href="#contents">Back to contents ↑</a></p>
 ***
 
 ## About IMPHASH
@@ -110,7 +108,6 @@ Of course, malicious files are not necessarily limited to the PE format, but her
 In the structure of malware, while an attacker can easily modify the bits and the overall composition thereby changing its standard hash they cannot as easily alter its behavior. It is precisely because IMPHASH is derived from the behavior of the attacker and the malware that it proves so valuable to us.
 
 
-<p align="right"><a href="#contents">Back to contents ↑</a></p>
 ***
 
 > *Alright, now it’s time to dive into the mechanics & logic of the rule*
@@ -205,7 +202,6 @@ This rule specifically looks for a non-zero `Imphash`, rather than just the crea
 Consequently, the rule is not inherently prone to false positives, though it does require in-depth investigation whenever it is triggered.
 
 
-<p align="right"><a href="#contents">Back to contents ↑</a></p>
 ***
 
 ## About Laboratory
@@ -383,7 +379,6 @@ index=sysmon   process_path="*certutil.exe*"  EventID=11 | table  User process_p
 
 
 
-<p align="right"><a href="#contents">Back to contents ↑</a></p>
 ***
 
 ## At The End
@@ -397,15 +392,14 @@ I would appreciate it if you could share your thoughts with me.
 
 
 
-<p align="right"><a href="#contents">Back to contents ↑</a></p>
 
 ---
 ## Refrences :
-https://github.com/SigmaHQ/sigma/blob/master/rules/windows/create_stream_hash/create_stream_hash_ads_executable.yml
-https://attack.mitre.org/techniques/T1564/004/
-https://attack.mitre.org/detectionstrategies/DET0432/#AN1206
-https://developer.ibm.com/articles/alternate-data-streams/
-https://www.cybertriage.com/blog/intro-to-imphash-for-dfir-fuzzy-malware-matching/#What%20is%20an%20ImpHash
+- https://github.com/SigmaHQ/sigma/blob/master/rules/windows/create_stream_hash/create_stream_hash_ads_executable.yml
+- https://attack.mitre.org/techniques/T1564/004/
+- https://attack.mitre.org/detectionstrategies/DET0432/#AN1206
+- https://developer.ibm.com/articles/alternate-data-streams/
+- https://www.cybertriage.com/blog/intro-to-imphash-for-dfir-fuzzy-malware-matching/#What%20is%20an%20ImpHash
 https://dev.to/itsmegsg/ads-alternate-data-streams-beginner-friendly-poc-27m4
 
 ---
