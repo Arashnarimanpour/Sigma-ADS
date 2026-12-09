@@ -23,13 +23,13 @@
 
 [04 · Rule analysis](#about-sigma-rule)
 
-[05 · Laboratory](#about-laboratory)
-
-### Lab
-
 [Detection logic](#check-the-logic-of-the-roll)
 
 [False positives](#part-3)
+
+### Lab
+
+[05 · Laboratory](#about-laboratory)
 
 
 
