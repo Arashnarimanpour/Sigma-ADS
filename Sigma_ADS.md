@@ -46,10 +46,12 @@ It complicates both the detection process for SOC teams and EDR solutions and th
 
 ![796](Pasted%20image%2020261207225522.png)
 
-- Create ASD file 
+- Create ASD file
+
 ![796](Pasted%20image%2020261207225648.png)
 
 - Check The ADS File
+
 ![796](Pasted%20image%2020261207225825.png)
 
 
