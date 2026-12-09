@@ -75,7 +75,6 @@ In the structure of malware, while an attacker can easily modify the bits and th
 ***
 
 ###### Alright, now it’s time to dive into the mechanics & logic of the rule 
-
 ## About Sigma Rule
 What is the main purpose of Rule?
 Based on **[MITRE ATT&CK: T1564.004](https://attack.mitre.org/techniques/T1564/004/)**
