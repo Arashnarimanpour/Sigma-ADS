@@ -246,8 +246,9 @@ Although reference configurations such as Sysmon Modular may already include Eve
 
 
 For our testing purposes, these predefined conditions may not capture all the events we want to monitor. Therefore, it is preferable to review and customize the existing filtering rules according to the specific detection requirements.
-In this scenario, we add an independent `TargetFilename` condition to match files ending with `:Zone.Identifier`, allowing Sysmon to include these Alternate Data Stream (ADS) events in its logging process.
+In this scenario, we add an independent `TargetFilename` with `OR-based RuleGroup` **condition** to match files ending with `:Zone.Identifier`, allowing Sysmon to include these Alternate Data Stream (ADS) events in its logging process.
 Therefore, let’s add a separate rule so that all `Zone.Identifier`s are recorded, without the current content-based restrictions.
+The original Sysmon configuration applies a content-based restriction to Zone.Identifier streams, requiring both the TargetFilename and Contents conditions to match.
 
 
 Run PowerShell as an Administrator and assign your configuration path to the `$Config` variable :
