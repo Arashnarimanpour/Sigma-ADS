@@ -211,7 +211,7 @@ For example:
 - File management tools and backup software may utilize ADS.
 
 Of course, you should keep one distinction in mind:
-The `Zone.Identifier`—which browsers typically create for the "Mark of the Web"—is a text-based stream; its mere presence does not indicate a hidden executable file.
+The `Zone.Identifier` which browsers typically create for the "Mark of the Web" is a text-based stream; its mere presence does not indicate a hidden executable file.
 This rule specifically looks for a non-zero `Imphash`, rather than just the creation of any Alternate Data Stream (ADS).
 Consequently, the rule is not inherently prone to false positives, though it does require in-depth investigation whenever it is triggered.
 
