@@ -103,8 +103,8 @@ Also complicates both the detection process for **SOC** teams and **EDR** soluti
 ***
 
 ## About IMPHASH
-**IMPHASH** focuses only on the executable’s import table, which contains information about the external functions and libraries used by the executable. Executables will have the same import table if they are variations of each other or compiled using the same basic build infrastructure. 
-In Windows, when a PE file is executed, it invokes specific functions; the IMPHASH is derived based on these functions, which are located within the Import Table (or Import Directory). This is why, even when significant structural changes are made to malware, the IMPHASH often remains unchanged with the exception of malware that employs mechanisms such as Dynamic API resolution.
+**IMPHASH** focuses only on the executable’s import table, which contains information about the external functions and libraries used by the executable. Executables may have the same import table if they are variations of each other or compiled using the same basic build environments. 
+In Windows, when a PE file is executed, it invokes specific functions. IMPHASH is derived from the statically imported functions and libraries listed in the **PE Import Table**, without requiring the executable to run. This is why, even when significant structural changes are made to malware, the IMPHASH often remains unchanged with the exception of malware that employs mechanisms such as Dynamic API resolution.
 To identify PE files using IMPHASH which can be seen in Sysmon `EventID=15` it is best to look for hashes other than `00000000000000000000000000000000`. According to Sysmon documentation, this value appears when a file's format is undefined; however, in practice, it is assigned to files that lack a PE structure, as illustrated in the image below :
 
 <p align="center">
