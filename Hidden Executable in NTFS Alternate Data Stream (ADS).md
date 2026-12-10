@@ -119,7 +119,7 @@ To identify PE files using IMPHASH which can be seen in Sysmon `EventID=15` it i
 Of course, malicious files are not necessarily limited to the PE format, but here our focus is on PE files.
 
 **But what is the key factor that makes IMPHASH so significant?**
-In the structure of malware, while an attacker can easily modify the bits and the overall composition thereby changing its standard hash they cannot as easily alter its behavior. It is precisely because IMPHASH is derived from the behavior of the attacker and the malware that it proves so valuable to us.
+In the structure of malware, while an attacker can easily modify the bits and the overall composition thereby changing its standard hash they cannot as easily alter its behavior. It is precisely because IMPHASH is derived from the behavior of the PE files and also the malwares so that proves so valuable to us.
 
 
 ***
