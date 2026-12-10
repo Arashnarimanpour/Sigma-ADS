@@ -79,7 +79,7 @@ Let’s start with the concept of ADS, or "Alternate Data Stream." This feature 
 ADS is highly significant for several reasons:
 It is a feature that allows for the hidden of files within the filesystem and the MFT, an attacker can leverage it to establish persistence.
 It enables attackers to Keep hidden sensitive data.
-It complicates both the detection process for SOC teams and EDR solutions and the Incident Response (IR) process.
+Also complicates both the detection process for SOC teams and EDR solutions and the Incident Response (IR) process.
 - Create Normal Directory
 
 <p align="center">
