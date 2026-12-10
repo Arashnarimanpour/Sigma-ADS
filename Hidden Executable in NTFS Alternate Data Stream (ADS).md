@@ -1,6 +1,6 @@
 <!-- Presentation layer only: original article text, code and image references retained. -->
 
-<h1 align="center">Sigma-ADS</h1>
+<h1 align="center">Sigma-ADS-Detection</h1>
 <p align="center"><strong>Hidden Executable In NTFS Alternate Data Stream</strong></p>
 <p align="center"><code>Detection Engineering</code> · <code>Windows</code> · <code>Sigma</code> · <code>Sysmon</code> · <code>Splunk</code></p>
 <p align="center"><a href="https://attack.mitre.org/techniques/T1564/004/"><strong>MITRE ATT&amp;CK · T1564.004</strong></a></p>
