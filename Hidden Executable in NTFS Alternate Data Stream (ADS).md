@@ -77,9 +77,9 @@ regression_tests_path: regression_data/rules/windows/create_stream_hash/create_s
 ## About ADS
 Let’s start with the concept of ADS, or "Alternate Data Stream." This feature allows Windows files to contain one or more additional data streams alongside their primary, standard content. Essentially, it is a feature of the NTFS file system that enables data to be hidden within another object, without altering the visible content or file size. By using commands such as `dir /r` and examining the `$DATA` attribute, one can identify exactly what data streams are associated with a given file.
 ADS is highly significant for several reasons:
-It is a feature that allows for the hidden of files within the filesystem and the MFT, an attacker can leverage it to establish persistence.
+It is a feature that allows for the hidden of files within the **filesystem** and the **MFT**, an attacker can leverage it to establish **persistence**.
 It enables attackers to Keep hidden sensitive data.
-Also complicates both the detection process for SOC teams and EDR solutions and the Incident Response (IR) process.
+Also complicates both the detection process for **SOC** teams and **EDR** solutions and the **Incident Response** (IR) process.
 - Create Normal Directory
 
 <p align="center">
