@@ -397,7 +397,9 @@ index=sysmon   process_path="*certutil.exe*"  EventID=11 | table  User process_p
 
 ## At The End
 Finally, thank you for taking the time to review this project. While there are certainly other topics related to Detection Engineering that could have been included, our goal was to examine a specific Sigma rule and its underlying logic including components such as ADS files and IMPHASH and to gain a solid understanding of `EventCode=15`.
+
 The primary goal of this project is to understand the underlying concepts of a detection, going beyond merely writing or executing a rule.
+
 I would appreciate it if you could share your thoughts with me.
 
 
