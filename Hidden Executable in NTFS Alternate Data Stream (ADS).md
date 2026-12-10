@@ -134,7 +134,7 @@ Hidden Executable In NTFS Alternate Data Stream
 
 **The objective is to detect instances where an executable file is created or stored within an NTFS Alternate Data Stream (ADS).**
 
-### Check the logic of the roll
+### Check the logic of the rule
 
 #### Part 1
 In this part 
